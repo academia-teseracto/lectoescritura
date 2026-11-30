@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Juegos guiados de lectura, escritura y números de primero de Primaria. Aprende a tu ritmo con Teseracto.">
+<title>Pequeños descubrimientos · Academia Teseracto</title>
+<link rel="stylesheet" href="estilo.css">
+<script src="banco.js" defer></script><script src="juego.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a href="https://www.academiateseracto.es" class="brand" target="_blank" rel="noopener" aria-label="Academia Teseracto, página web"><img src="logo.png" alt="Academia Teseracto"></a>
+  <button class="home-button" id="home">⌂ Inicio</button>
+</header>
+<main id="app">
+<section id="landing">
+  <div class="hero">
+    <div><p class="eyebrow">1.º DE PRIMARIA · LENGUA Y MATEMÁTICAS</p><h1>Pequeños<br>descubrimientos</h1><p>Leemos, jugamos y contamos. Un paso cada vez.</p><button class="primary" id="continue">Empezar aventura <span aria-hidden="true">→</span></button></div>
+    <div class="illustration" aria-hidden="true"><div class="tile t1">ma</div><div class="tile t2">12</div><div class="tile t3">sol</div><svg viewBox="0 0 220 160"><path d="M25 121 Q72 57 118 105 T209 49" stroke="#9e8dd9" stroke-width="5" stroke-dasharray="7 9" fill="none" stroke-linecap="round"/><circle cx="32" cy="27" r="13" fill="#FFC971"/><path d="M32 6v-6 M32 48v8 M11 27H1 M53 27h9 M17 12l-7-7 M47 42l7 7 M47 12l7-7 M17 42l-7 7" stroke="#dca947" stroke-width="3" stroke-linecap="round"/><path d="M132 127l11-19 11 19 21 3-16 15 4 21-20-10-19 10 4-21-16-15z" fill="#a4dccb" stroke="#78bca8" stroke-width="2"/></svg></div>
+  </div>
+  <div class="section-title"><h2>Elige una clase</h2><p>Rondas de 6 retos. Puedes volver cuando quieras.</p></div>
+  <div id="lessons" class="lessons"></div>
+  <details class="adult"><summary>Información para la persona adulta</summary><p>Este juego practica decisiones por elección. No mide la lectura oral ni la letra ligada: escúchale leer y acompáñale con lápiz y papel. En las preguntas de escucha usa el altavoz. Si el dispositivo no tiene voz española, pulsa «Ver palabra para el adulto», léela en voz alta y ocúltala antes de que responda. La práctica queda en este navegador; no se envían datos.</p><button class="secondary" id="reset">Reiniciar avance local</button></details>
+</section>
+<section id="lesson" hidden></section>
+<section id="game" hidden></section>
+<section id="finish" hidden></section>
+<noscript>Para jugar, activa JavaScript en el navegador. El cuadernillo de papel puede utilizarse sin conexión.</noscript>
+</main>
+<footer><span>Un paso cada vez · Academia Teseracto</span><a href="https://www.academiateseracto.es" rel="noopener" target="_blank">Visita Teseracto ↗</a></footer>
+</body></html>
